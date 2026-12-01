@@ -54,8 +54,6 @@ ul p {
 img {
   width: 100%;
   display: block;
-}
-.imgbox img {
   height: 100%;
   object-fit: contain;
 }
@@ -69,28 +67,10 @@ h4 {
   font-weight: bold;
   padding-top: 10px;
 }
-.pickerbox h4 {
+.padding0 {
   padding: 0;
 }
-/* .pickerbox h4:hover {
-    color:#125bec;
-} */
-.materiallink:hover {
-  color: #125bec;
-}
-.textbox {
-  background-color: #adafb6;
-  border-radius: 10px;
-  padding: 2%;
-  margin: 10px;
-}
-.center {
-  display: grid;
-  justify-content: center;
-  background: none;
-  text-align: center;
-}
-.spacebox {
+.bgbox {
   padding: 3%;
   background-color: #dce0e8;
   border-radius: 10px;
@@ -101,18 +81,27 @@ h4 {
   border-radius: 10px;
   margin-top: 10px;
 }
-.hidden {
-  display: none;
-}
-.padding0 {
+.pickerbox h4 {
   padding: 0;
 }
-
-#wip {
-  border: 10px solid red;
+.textbox {
+  background-color: #adafb6;
+  border-radius: 10px;
+  padding: 2%;
+  margin: 10px;
 }
-h1 {
-  font-size: 6vw;
+.materiallink:hover {
+  color: #125bec;
+}
+.center {
+  display: grid;
+  justify-content: center;
+  background: none;
+  text-align: center;
+  padding-bottom:10px
+}
+.hidden {
+  display: none;
 }
 @media (min-width: 600px) {
   header .spacebox,
@@ -129,10 +118,14 @@ h1 {
   .material {
     width: 75%;
   }
+  .faq {
+    display: grid;
+    justify-items: center;
+  }
   .imgbox {
     aspect-ratio: 4 / 3;
   }
-  .big{
+  .bigimg{
     aspect-ratio:3/5;
   }
   .forfattaren {
@@ -142,5 +135,11 @@ h1 {
   }
   .forfattaren .center {
     grid-column: 1 / -1;
+  }
+}
+@media (min-width:1200px){
+  .home {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
   }
 }
