@@ -27,7 +27,9 @@ main {
 header p a {
   font-style: italic;
 }
-
+hr {
+  margin-top: 3%;
+}
 nav {
   display: grid;
   justify-content: space-around;
@@ -89,6 +91,7 @@ h4 {
   border-radius: 10px;
   padding: 2%;
   margin: 10px;
+  align-self: stretch;
 }
 .materiallink:hover {
   color: #125bec;
@@ -98,10 +101,19 @@ h4 {
   justify-content: center;
   background: none;
   text-align: center;
-  padding-bottom:10px
+  padding-bottom: 10px;
 }
 .hidden {
   display: none;
+}
+#title {
+  font-family: "Copperplate Gothic Bold Regular";
+  font-size: 6vw;
+}
+@font-face {
+  font-family: "Copperplate Gothic Bold Regular";
+  src: url(/.assets/COPRGTB.woff) format("woff");
+  font-display: swap;
 }
 @media (min-width: 600px) {
   header .spacebox,
@@ -118,26 +130,26 @@ h4 {
   .material {
     width: 75%;
   }
-  .faq {
+  .centermain {
     display: grid;
     justify-items: center;
   }
   .imgbox {
     aspect-ratio: 4 / 3;
+    overflow: hidden;
   }
-  .bigimg{
-    aspect-ratio:3/5;
+  .bigimg {
+    aspect-ratio: 3/5;
   }
   .forfattaren {
     display: grid;
-    grid-template-columns: repeat(2,1fr);
-    align-items: start;
+    grid-template-columns: repeat(2, 1fr);
   }
   .forfattaren .center {
     grid-column: 1 / -1;
   }
 }
-@media (min-width:1200px){
+@media (min-width: 1200px) {
   .home {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
