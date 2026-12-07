@@ -5,7 +5,7 @@ html {
 }
 * {
   margin: 0;
-  color: var(--ctp-macchiato-text);
+  color: var(--ctp-mocha-text);
   font-family:
     "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
     "Arial", "sans-serif";
@@ -21,7 +21,7 @@ footer {
 header,
 footer,
 main {
-  background-color: var(--ctp-macchiato-base);
+  background-color: var(--ctp-mocha-base);
 }
 header p a {
   font-style: italic;
@@ -41,7 +41,7 @@ nav p {
   font-weight: bold;
 }
 a:hover {
-  color: var(--ctp-macchiato-blue);
+  color: var(--ctp-mocha-blue);
 }
 a {
   text-decoration: none;
@@ -73,12 +73,12 @@ h4 {
 }
 .bgbox {
   padding: 3%;
-  background-color: var(--ctp-macchiato-surface0);
+  background-color: var(--ctp-mocha-surface0);
   border-radius: 10px;
 }
 .pickerbox {
   padding: 3%;
-  background-color: var(--ctp-macchiato-surface1);
+  background-color: var(--ctp-mocha-surface1);
   border-radius: 10px;
   margin-top: 10px;
 }
@@ -86,14 +86,14 @@ h4 {
   padding: 0;
 }
 .textbox {
-  background-color: var(--ctp-macchiato-surface2);
+  background-color: var(--ctp-mocha-surface2);
   border-radius: 10px;
   padding: 2%;
   margin: 10px;
   align-self: stretch;
 }
 .materiallink:hover {
-  color: var(--ctp-macchiato-blue);
+  color: var(--ctp-mocha-blue);
 }
 .center {
   display: grid;
