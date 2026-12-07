@@ -7,7 +7,7 @@ html {
   margin: 0;
   color: var(--ctp-mocha-text);
   font-family:
-    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    "Tahoma", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
     "Arial", "sans-serif";
   font-weight: normal;
   scroll-behavior: smooth;
@@ -16,24 +16,24 @@ html {
 header,
 main,
 footer {
-  padding: 2%;
+  padding: 3%;
 }
 header,
 footer,
 main {
   background-color: var(--ctp-mocha-base);
 }
-header p a {
+header p a, ul p {
   font-style: italic;
 }
 hr {
-  margin-top: 3%;
+  margin: 3% 0;
 }
 nav {
   display: grid;
   justify-content: space-around;
   grid-template-columns: repeat(4, max-content);
-  padding: 10px;
+  padding: 3% 0;
 }
 nav a,
 nav p {
@@ -49,9 +49,7 @@ a {
 li a {
   font-weight: bold;
 }
-ul p {
-  font-style: italic;
-}
+
 img {
   width: 100%;
   display: block;
@@ -66,7 +64,7 @@ h2,
 h3,
 h4 {
   font-weight: bold;
-  padding-top: 10px;
+  padding:3% 0;
 }
 .padding0 {
   padding: 0;
@@ -80,7 +78,7 @@ h4 {
   padding: 3%;
   background-color: var(--ctp-mocha-surface1);
   border-radius: 10px;
-  margin-top: 10px;
+  margin: 3% 0;
 }
 .pickerbox h4 {
   padding: 0;
@@ -88,8 +86,8 @@ h4 {
 .textbox {
   background-color: var(--ctp-mocha-surface2);
   border-radius: 10px;
-  padding: 2%;
-  margin: 10px;
+  padding: 3%;
+  margin: 3% 0;
   align-self: stretch;
 }
 .materiallink:hover {
@@ -105,13 +103,29 @@ h4 {
 .hidden {
   display: none;
 }
+.home {
+  border-radius: 10px 10px 0 0;
+}
+.credits {
+  border-radius: 0 0 10px 10px;
+}
+.bigimg{
+  border-radius: 10px;
+  overflow: hidden;
+}
+.noradius{
+  border-radius: 0;
+}
 #title {
   font-family: "Copperplate Gothic Bold Regular";
-  font-size: 6vw;
+  font-size: 8vw;
+}
+.forfattarmargin{
+  margin:3%;
 }
 @font-face {
   font-family: "Copperplate Gothic Bold Regular";
-  src: url(/.assets/COPRGTB.woff) format("woff");
+  src: url(.assets/COPRGTB.woff) format("woff");
   font-display: swap;
 }
 @media (min-width: 600px) {
@@ -119,15 +133,19 @@ h4 {
   footer .spacebox {
     display: block;
   }
+  nav{
+    font-size: 1.5em;
+  }
   .home {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    gap:3%;
   }
   .credits {
     grid-column: 1/-1;
   }
   .material {
-    width: 75%;
+    width: 80%;
   }
   .centermain {
     display: grid;
@@ -138,7 +156,8 @@ h4 {
     overflow: hidden;
   }
   .bigimg {
-    aspect-ratio: 3/5;
+    aspect-ratio: 9/16;
+    overflow: hidden;
   }
   .forfattaren {
     display: grid;
@@ -146,6 +165,9 @@ h4 {
   }
   .forfattaren .center {
     grid-column: 1 / -1;
+  }
+  .materiallink{
+    font-size:1.1rem
   }
 }
 @media (min-width: 1200px) {
