@@ -1,13 +1,14 @@
+@import url("https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css");
 html {
   margin: 0;
   padding: 0;
 }
 * {
   margin: 0;
-  color: #333444;
+  color: var(--ctp-macchiato-text);
   font-family:
     "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
-    Arial, sans-serif;
+    "Arial", "sans-serif";
   font-weight: normal;
   scroll-behavior: smooth;
   box-sizing: border-box;
@@ -15,14 +16,12 @@ html {
 header,
 main,
 footer {
-  /* border: 1px solid black; */
-  min-height: 10vh;
   padding: 2%;
 }
 header,
 footer,
 main {
-  background-color: #eff1f5;
+  background-color: var(--ctp-macchiato-base);
 }
 header p a {
   font-style: italic;
@@ -42,7 +41,7 @@ nav p {
   font-weight: bold;
 }
 a:hover {
-  color: #125bec;
+  color: var(--ctp-macchiato-blue);
 }
 a {
   text-decoration: none;
@@ -74,12 +73,12 @@ h4 {
 }
 .bgbox {
   padding: 3%;
-  background-color: #dce0e8;
+  background-color: var(--ctp-macchiato-surface0);
   border-radius: 10px;
 }
 .pickerbox {
   padding: 3%;
-  background-color: #b8bcc4;
+  background-color: var(--ctp-macchiato-surface1);
   border-radius: 10px;
   margin-top: 10px;
 }
@@ -87,14 +86,14 @@ h4 {
   padding: 0;
 }
 .textbox {
-  background-color: #adafb6;
+  background-color: var(--ctp-macchiato-surface2);
   border-radius: 10px;
   padding: 2%;
   margin: 10px;
   align-self: stretch;
 }
 .materiallink:hover {
-  color: #125bec;
+  color: var(--ctp-macchiato-blue);
 }
 .center {
   display: grid;
