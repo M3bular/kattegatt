@@ -7,15 +7,16 @@ html {
   margin: 0;
   color: var(--ctp-mocha-text);
   font-family:
-    "Tahoma", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
-    "Arial", "sans-serif";
+    "Tahoma", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", "Arial",
+    "sans-serif";
   font-weight: normal;
   scroll-behavior: smooth;
   box-sizing: border-box;
 }
 header,
 main,
-footer {
+footer,
+.forfattarmargin {
   padding: 3%;
 }
 header,
@@ -23,7 +24,8 @@ footer,
 main {
   background-color: var(--ctp-mocha-base);
 }
-header p a, ul p {
+header p a,
+ul p {
   font-style: italic;
 }
 hr {
@@ -43,6 +45,7 @@ nav p {
 a:hover {
   color: var(--ctp-mocha-blue);
 }
+footer,
 a {
   text-decoration: none;
 }
@@ -56,17 +59,15 @@ img {
   height: 100%;
   object-fit: contain;
 }
-footer {
-  text-decoration: none;
-}
 h1,
 h2,
 h3,
 h4 {
   font-weight: bold;
-  padding:3% 0;
+  padding: 3% 0;
 }
-.padding0 {
+.padding0,
+.pickerbox h4 {
   padding: 0;
 }
 .bgbox {
@@ -79,9 +80,6 @@ h4 {
   background-color: var(--ctp-mocha-surface1);
   border-radius: 10px;
   margin: 3% 0;
-}
-.pickerbox h4 {
-  padding: 0;
 }
 .textbox {
   background-color: var(--ctp-mocha-surface2);
@@ -109,19 +107,16 @@ h4 {
 .credits {
   border-radius: 0 0 10px 10px;
 }
-.bigimg{
+.bigimg {
   border-radius: 10px;
   overflow: hidden;
 }
-.noradius{
+.noradius {
   border-radius: 0;
 }
 #title {
   font-family: "Copperplate Gothic Bold Regular";
   font-size: 8vw;
-}
-.forfattarmargin{
-  margin:3%;
 }
 @font-face {
   font-family: "Copperplate Gothic Bold Regular";
@@ -133,15 +128,15 @@ h4 {
   footer .spacebox {
     display: block;
   }
-  nav{
+  nav {
     font-size: 1.5em;
   }
   .home {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap:3%;
+    gap: 3%;
   }
-  .credits {
+  .credits, .forfattaren .center {
     grid-column: 1/-1;
   }
   .material {
@@ -163,11 +158,8 @@ h4 {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
-  .forfattaren .center {
-    grid-column: 1 / -1;
-  }
-  .materiallink{
-    font-size:1.1rem
+  .materiallink {
+    font-size: 1.1rem;
   }
 }
 @media (min-width: 1200px) {
